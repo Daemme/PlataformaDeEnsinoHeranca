@@ -1,0 +1,14 @@
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\bin\Debug\net8.0\PlataformaDeEnsinoHeranca.exe
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\bin\Debug\net8.0\PlataformaDeEnsinoHeranca.deps.json
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\bin\Debug\net8.0\PlataformaDeEnsinoHeranca.runtimeconfig.json
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\bin\Debug\net8.0\PlataformaDeEnsinoHeranca.dll
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\bin\Debug\net8.0\PlataformaDeEnsinoHeranca.pdb
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.AssemblyInfoInputs.cache
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.AssemblyInfo.cs
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.csproj.CoreCompileInputs.cache
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.dll
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\refint\PlataformaDeEnsinoHeranca.dll
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.pdb
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\PlataformaDeEnsinoHeranca.genruntimeconfig.cache
+C:\projetos\PlataformaDeEnsinoHeranca\PlataformaDeEnsinoHeranca\obj\Debug\net8.0\ref\PlataformaDeEnsinoHeranca.dll
